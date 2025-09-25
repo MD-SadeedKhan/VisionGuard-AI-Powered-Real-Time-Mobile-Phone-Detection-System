@@ -1,0 +1,7 @@
+train: C:/Users/sadid/VisionGuard-AI-Powered-Real-Time-Mobile-Phone-Detection-System/datasets/train/images
+val: C:/Users/sadid/VisionGuard-AI-Powered-Real-Time-Mobile-Phone-Detection-System/datasets/val/images
+test: C:/Users/sadid/VisionGuard-AI-Powered-Real-Time-Mobile-Phone-Detection-System/datasets/test/images
+
+
+nc: 2
+names: ['phone', 'head']
